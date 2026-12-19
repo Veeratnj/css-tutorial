@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Specificity</title>
+<style>
+p { color: black; } /* Specificity 0,0,1 */
+.cls { color: blue; } /* 0,1,0 beats element */
+p.cls { color: green; } /* 0,1,1 */
+#unique { color: orange; } /* 1,0,0 beats class */
+.force { color: red !important; } /* !important overrides everything (use rarely) */
+</style>
+</head>
+<body>
+<h1>CSS Specificity</h1>
+<p>Element: black</p>
+<p class='cls'>Class + element: green</p>
+<p class='cls' id='unique'>ID wins: orange</p>
+<p class='cls' id='unique' style='color:purple'>Inline style (1,0,0,0) beats ID: purple</p>
+<p class='force' id='unique'>!important wins: red</p>
+</body>
+</html>

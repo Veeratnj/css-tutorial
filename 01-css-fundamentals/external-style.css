@@ -1,0 +1,4 @@
+/* External stylesheet shared by the examples in this folder */
+.external { color: purple; font-weight: bold; } /* Applied to class external */
+body.ext-demo { background: #f4f4f4; } /* Applied to body with class ext-demo */
+.ext-title { color: darkorange; } /* Applied to heading */

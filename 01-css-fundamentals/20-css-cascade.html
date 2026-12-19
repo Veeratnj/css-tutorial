@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Cascade</title>
+<style>
+p { color: red; } /* Earlier rule */
+p { color: green; } /* Same specificity: LAST rule wins */
+.late { color: blue; }
+</style>
+</head>
+<body>
+<h1>CSS Cascade</h1>
+<p>Green: later rule overrides the earlier one.</p>
+<p class='late'>Blue: higher specificity.</p>
+<p>Cascade order: importance, then specificity, then source order.</p>
+</body>
+</html>

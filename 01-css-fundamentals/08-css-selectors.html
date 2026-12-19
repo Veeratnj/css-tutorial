@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Selectors</title>
+<style>
+p { color: navy; } /* Element selector */
+.note { background: #ffd; } /* Class selector */
+#main { border: 2px solid green; } /* ID selector */
+* { font-family: Arial; } /* Universal selector */
+h2, h3 { color: tomato; } /* Grouping selector */
+div p { font-style: italic; } /* Descendant selector */
+input[type='text'] { border: 2px solid purple; } /* Attribute selector */
+</style>
+</head>
+<body>
+<h2>Selectors overview</h2>
+<h3>Heading 3</h3>
+<p>Element selector</p>
+<p class='note'>Class selector</p>
+<p id='main'>ID selector</p>
+<div><p>Descendant selector</p></div>
+<input type='text' placeholder='Attribute selector'>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Inheritance</title>
+<style>
+.parent { color: blue; font-family: Georgia; border: 2px solid red; padding: 10px; } /* color and font inherit; border does not */
+.child-reset { color: inherit; border: inherit; } /* inherit keyword forces inheritance */
+.child-own { color: initial; } /* initial resets to default */
+</style>
+</head>
+<body>
+<h1>CSS Inheritance</h1>
+<div class='parent'>
+Parent text.
+<p>Child paragraph inherits colour and font, but not border.</p>
+<p class='child-reset'>Forced to inherit border too.</p>
+<p class='child-own'>Reset with initial.</p>
+</div>
+</body>
+</html>
