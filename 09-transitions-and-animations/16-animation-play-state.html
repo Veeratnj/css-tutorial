@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Animation Play State</title>
+<style>
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.box { width: 100px; height: 100px; background: #36c; color: white; margin: 30px; animation: spin 3s linear infinite; }
+.box:hover { animation-play-state: paused; } /* Pause while hovering */
+.btn-box { animation-play-state: running; } /* running is the default */
+.btn-box.paused { animation-play-state: paused; } /* Toggled by JavaScript below */
+</style>
+</head>
+<body>
+<h1>Animation Play State</h1>
+<div class='box'>Hover to pause</div>
+<div class='box btn-box' id='b'>Button</div>
+<button onclick="document.getElementById('b').classList.toggle('paused')">Pause / Resume</button> <!-- JavaScript toggles the paused class -->
+</body>
+</html>

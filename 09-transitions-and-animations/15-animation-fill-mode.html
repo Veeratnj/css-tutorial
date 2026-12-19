@@ -1,0 +1,23 @@
+<!DOCTYPE html> <!-- HTML5 -->
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Animation Fill Mode</title>
+<style>
+@keyframes move { from { margin-left: 50px; background: gold; } to { margin-left: 300px; background: crimson; } }
+.box { width: 120px; height: 40px; background: #36c; color: white; margin: 8px 0; animation-name: move; animation-duration: 2s; animation-delay: 1s; } /* Delay makes the before/after styles visible */
+.none { animation-fill-mode: none; } /* Default: styles only apply while running */
+.forwards { animation-fill-mode: forwards; } /* Keeps the LAST keyframe after finishing */
+.backwards { animation-fill-mode: backwards; } /* Applies the FIRST keyframe during the delay */
+.both { animation-fill-mode: both; } /* forwards + backwards */
+</style>
+</head>
+<body>
+<h1>Animation Fill Mode</h1>
+<p>Reload the page to replay.</p>
+<div class='box none'>none</div>
+<div class='box forwards'>forwards</div>
+<div class='box backwards'>backwards</div>
+<div class='box both'>both</div>
+</body>
+</html>
