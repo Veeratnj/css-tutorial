@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Position Relative</title>
+<style>
+div { width: 150px; height: 50px; border: 1px solid #333; margin: 5px; }
+.ref { background: #ddd; }
+.rel { position: relative; top: 20px; left: 40px; background: #fcc; } /* Offset from its normal position; original space is kept */
+</style>
+</head>
+<body>
+<h1>Position Relative</h1>
+<div class='ref'>Normal</div>
+<div class='rel'>relative: top 20, left 40</div>
+<div class='ref'>Normal (keeps its place)</div>
+</body>
+</html>

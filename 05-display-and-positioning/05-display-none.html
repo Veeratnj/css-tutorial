@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Display None</title>
+<style>
+.hidden { display: none; } /* Element is removed: takes no space */
+</style>
+</head>
+<body>
+<h1>Display None</h1>
+<p>Before</p>
+<p class='hidden'>You cannot see me and I take no space.</p>
+<p>After (directly follows Before)</p>
+<button onclick="document.querySelector('.hidden').style.display='block'">Show hidden paragraph</button> <!-- JavaScript can toggle display -->
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Overflow</title>
+<style>
+div { width: 200px; height: 60px; border: 2px solid #333; margin: 10px; display: inline-block; vertical-align: top; }
+.v { overflow: visible; } /* Default: spills out */
+.h { overflow: hidden; } /* Clipped */
+.s { overflow: scroll; } /* Always scrollbars */
+.a { overflow: auto; } /* Scrollbar only if needed */
+.x { overflow-x: auto; overflow-y: hidden; white-space: nowrap; } /* Per axis */
+</style>
+</head>
+<body>
+<h1>Overflow</h1>
+<div class='v'>visible: This long text goes beyond the box size and spills out of it.</div>
+<div class='h'>hidden: This long text goes beyond the box size and is clipped.</div>
+<div class='s'>scroll: This long text goes beyond the box size and shows scrollbars.</div>
+<div class='a'>auto: This long text goes beyond the box size and shows a scrollbar when needed.</div>
+<div class='x'>overflow-x auto with a long line that does not wrap at all</div>
+</body>
+</html>

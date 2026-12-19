@@ -1,0 +1,24 @@
+<!DOCTYPE html> <!-- HTML5 -->
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Display Property</title>
+<style>
+.item { background: #cde; border: 1px solid #36c; padding: 8px; margin: 4px; }
+.b { display: block; } /* Takes full width, new line */
+.i { display: inline; } /* Flows with text, ignores width/height */
+.ib { display: inline-block; width: 120px; } /* Inline flow, accepts width/height */
+.f { display: flex; } /* Flex container */
+.g { display: grid; } /* Grid container */
+.n { display: none; } /* Removed from layout */
+</style>
+</head>
+<body>
+<h1>Display Property</h1>
+<div class='item b'>block</div>
+<span class='item i'>inline</span><span class='item i'>inline</span>
+<div class='item ib'>inline-block</div><div class='item ib'>inline-block</div>
+<div class='item n'>none (hidden, no space)</div>
+<p>Common values: block, inline, inline-block, flex, grid, none.</p>
+</body>
+</html>

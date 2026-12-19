@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Visibility</title>
+<style>
+p { background: #eef; padding: 8px; }
+.invisible { visibility: hidden; } /* Hidden but STILL takes space */
+.gone { display: none; } /* Hidden and takes NO space */
+.collapse { opacity: 0; } /* Transparent, still clickable */
+</style>
+</head>
+<body>
+<h1>Visibility</h1>
+<p>One</p>
+<p class='invisible'>visibility: hidden (blank gap remains)</p>
+<p>Two</p>
+<p class='gone'>display: none</p>
+<p>Three</p>
+<p class='collapse'>opacity: 0</p>
+<p>Four</p>
+</body>
+</html>

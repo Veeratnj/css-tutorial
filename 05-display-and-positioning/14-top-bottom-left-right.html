@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Top, Bottom, Left, Right</title>
+<style>
+.wrap { position: relative; width: 320px; height: 200px; border: 2px solid #333; margin: 20px; }
+.p { position: absolute; width: 60px; height: 40px; background: orange; text-align: center; line-height: 40px; }
+.tl { top: 0; left: 0; } /* Top-left corner */
+.tr { top: 0; right: 0; } /* Top-right corner */
+.bl { bottom: 0; left: 0; } /* Bottom-left corner */
+.br { bottom: 0; right: 0; } /* Bottom-right corner */
+.center { top: 50%; left: 50%; transform: translate(-50%, -50%); background: teal; color: white; } /* Perfect centre */
+</style>
+</head>
+<body>
+<h1>Top, Bottom, Left, Right</h1>
+<div class='wrap'>
+<div class='p tl'>TL</div>
+<div class='p tr'>TR</div>
+<div class='p bl'>BL</div>
+<div class='p br'>BR</div>
+<div class='p center'>C</div>
+</div>
+</body>
+</html>

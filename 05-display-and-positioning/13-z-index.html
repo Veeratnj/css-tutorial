@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Z-index</title>
+<style>
+.box { position: absolute; width: 120px; height: 120px; color: white; padding: 8px; } /* z-index only works on positioned elements */
+.a { background: crimson; top: 20px; left: 20px; z-index: 1; }
+.b { background: royalblue; top: 60px; left: 60px; z-index: 3; } /* Highest: on top */
+.c { background: seagreen; top: 100px; left: 100px; z-index: 2; }
+</style>
+</head>
+<body>
+<h1>Z-index</h1>
+<div class='box a'>z-index 1</div>
+<div class='box b'>z-index 3</div>
+<div class='box c'>z-index 2</div>
+</body>
+</html>
