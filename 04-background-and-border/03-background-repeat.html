@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Background Repeat</title>
+<style>
+div { height: 120px; margin-bottom: 10px; border: 1px solid #333; background-image: url('https://picsum.photos/40'); }
+.repeat { background-repeat: repeat; } /* Default: tiles both ways */
+.x { background-repeat: repeat-x; } /* Horizontal only */
+.y { background-repeat: repeat-y; } /* Vertical only */
+.no { background-repeat: no-repeat; } /* Once */
+.space { background-repeat: space; } /* Tiles with equal gaps */
+</style>
+</head>
+<body>
+<h1>Background Repeat</h1>
+<div class='repeat'>repeat</div>
+<div class='x'>repeat-x</div>
+<div class='y'>repeat-y</div>
+<div class='no'>no-repeat</div>
+<div class='space'>space</div>
+</body>
+</html>

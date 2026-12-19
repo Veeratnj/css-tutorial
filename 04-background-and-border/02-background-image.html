@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Background Image</title>
+<style>
+.hero { height: 200px; background-image: url('https://picsum.photos/600/200'); color: white; font-size: 28px; padding: 20px; text-shadow: 1px 1px 3px black; } /* url() sets the image */
+.fallback { height: 100px; background-color: #444; background-image: url('missing.png'); color: white; margin-top: 10px; } /* Colour shows if image fails */
+</style>
+</head>
+<body>
+<h1>Background Image</h1>
+<div class='hero'>Text over a background image</div>
+<div class='fallback'>Background colour as fallback</div>
+</body>
+</html>

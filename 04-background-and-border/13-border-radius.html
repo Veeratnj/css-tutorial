@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Border Radius</title>
+<style>
+div { width: 120px; height: 80px; border: 3px solid teal; display: inline-block; margin: 10px; text-align: center; line-height: 80px; }
+.a { border-radius: 15px; } /* All corners */
+.b { border-radius: 50px 0 50px 0; } /* TL TR BR BL */
+.c { border-radius: 50% / 100% 100% 0 0; } /* Elliptical: arch shape */
+.d { border-top-left-radius: 40px; } /* Single corner */
+.circle { width: 80px; border-radius: 50%; } /* Circle */
+</style>
+</head>
+<body>
+<h1>Border Radius</h1>
+<div class='a'>15px</div>
+<div class='b'>mixed</div>
+<div class='c'>arch</div>
+<div class='d'>one corner</div>
+<div class='circle'>circle</div>
+</body>
+</html>

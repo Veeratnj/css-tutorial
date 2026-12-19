@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Background Size</title>
+<style>
+div { width: 300px; height: 150px; margin-bottom: 10px; border: 1px solid #333; background-image: url('https://picsum.photos/600/300'); background-repeat: no-repeat; color: white; }
+.auto { background-size: auto; } /* Original size */
+.cover { background-size: cover; } /* Fill box, may crop */
+.contain { background-size: contain; } /* Fit inside, may leave gaps */
+.fixed { background-size: 100px 50px; } /* Explicit size */
+.pct { background-size: 50% 100%; } /* Percentages */
+</style>
+</head>
+<body>
+<h1>Background Size</h1>
+<div class='auto'>auto</div>
+<div class='cover'>cover</div>
+<div class='contain'>contain</div>
+<div class='fixed'>100px 50px</div>
+<div class='pct'>50% 100%</div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Background Attachment</title>
+<style>
+.fixed { height: 250px; background-image: url('https://picsum.photos/1200/800'); background-attachment: fixed; background-size: cover; color: white; font-size: 24px; } /* fixed: image stays while page scrolls (parallax) */
+.scroll { height: 250px; background-image: url('https://picsum.photos/1200/801'); background-attachment: scroll; background-size: cover; color: white; font-size: 24px; } /* scroll: moves with the element (default) */
+.spacer { height: 400px; background: #eee; }
+</style>
+</head>
+<body>
+<h1>Background Attachment</h1>
+<div class='fixed'>fixed</div>
+<div class='spacer'>Scroll down and up</div>
+<div class='scroll'>scroll</div>
+<div class='spacer'></div>
+</body>
+</html>

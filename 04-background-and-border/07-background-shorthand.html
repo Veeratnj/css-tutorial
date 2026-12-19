@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Background Shorthand</title>
+<style>
+.box { height: 200px; background: #223 url('https://picsum.photos/300/200') no-repeat center / cover; color: white; padding: 10px; } /* color image repeat position / size in one line */
+.box2 { height: 100px; margin-top: 10px; background: url('https://picsum.photos/60') repeat-x left top #fed; } /* Order of values is flexible except size after position */
+</style>
+</head>
+<body>
+<h1>Background Shorthand</h1>
+<div class='box'>background: color image repeat position / size</div>
+<div class='box2'>repeat-x with fallback colour</div>
+</body>
+</html>

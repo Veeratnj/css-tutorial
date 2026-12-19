@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Radial Gradient</title>
+<style>
+div { height: 120px; margin-bottom: 10px; color: white; padding: 10px; }
+.a { background: radial-gradient(yellow, red); } /* Ellipse from centre */
+.b { background: radial-gradient(circle, white, navy); } /* Circle shape */
+.c { background: radial-gradient(circle at top left, cyan, blue); } /* Position */
+.d { background: radial-gradient(circle closest-side, lime 20%, green 60%, black); } /* Size and stops */
+</style>
+</head>
+<body>
+<h1>Radial Gradient</h1>
+<div class='a'>default</div>
+<div class='b'>circle</div>
+<div class='c'>circle at top left</div>
+<div class='d'>closest-side with stops</div>
+</body>
+</html>
