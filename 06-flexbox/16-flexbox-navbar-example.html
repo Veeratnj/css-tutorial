@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Flexbox Navbar Example</title>
+<style>
+body { margin: 0; font-family: Arial, sans-serif; }
+nav { display: flex; align-items: center; background: #223; padding: 0 20px; }
+.logo { color: white; font-weight: bold; font-size: 20px; margin-right: auto; } /* auto margin pushes links right */
+nav a { color: white; text-decoration: none; padding: 16px; }
+nav a:hover { background: #446; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; padding: 20px; }
+.card { flex: 1 1 200px; background: #eef; padding: 20px; border-radius: 8px; } /* Responsive cards */
+</style>
+</head>
+<body>
+<nav>
+<div class='logo'>MySite</div>
+<a href='#'>Home</a><a href='#'>About</a><a href='#'>Contact</a>
+</nav>
+<div class='cards'>
+<div class='card'>Card 1</div><div class='card'>Card 2</div><div class='card'>Card 3</div><div class='card'>Card 4</div>
+</div>
+</body>
+</html>

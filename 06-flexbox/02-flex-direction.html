@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Flex Direction</title>
+<style>
+.c { display: flex; background: #eef; padding: 8px; margin-bottom: 10px; }
+.item { background: #36c; color: white; padding: 12px; margin: 4px; }
+.row { flex-direction: row; } /* Default: left to right */
+.rowr { flex-direction: row-reverse; } /* Right to left */
+.col { flex-direction: column; } /* Top to bottom */
+.colr { flex-direction: column-reverse; } /* Bottom to top */
+</style>
+</head>
+<body>
+<h1>Flex Direction</h1>
+<p>row</p><div class='c row'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+<p>row-reverse</p><div class='c rowr'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+<p>column</p><div class='c col'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+<p>column-reverse</p><div class='c colr'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+</body>
+</html>

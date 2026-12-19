@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Align Items</title>
+<style>
+.c { display: flex; height: 120px; background: #eef; padding: 8px; margin-bottom: 8px; } /* align-items aligns items on the CROSS axis */
+.item { background: #36c; color: white; padding: 10px; margin: 2px; }
+.tall { padding: 25px 10px; }
+.a { align-items: stretch; } /* Default: fill height */
+.b { align-items: flex-start; }
+.d { align-items: center; }
+.e { align-items: flex-end; }
+.f { align-items: baseline; } /* Align text baselines */
+</style>
+</head>
+<body>
+<h1>Align Items</h1>
+<p>stretch</p><div class='c a'><div class='item'>1</div><div class='item tall'>2</div><div class='item'>3</div></div>
+<p>flex-start</p><div class='c b'><div class='item'>1</div><div class='item tall'>2</div><div class='item'>3</div></div>
+<p>center</p><div class='c d'><div class='item'>1</div><div class='item tall'>2</div><div class='item'>3</div></div>
+<p>flex-end</p><div class='c e'><div class='item'>1</div><div class='item tall'>2</div><div class='item'>3</div></div>
+<p>baseline</p><div class='c f'><div class='item'>1</div><div class='item tall'>2</div><div class='item'>3</div></div>
+</body>
+</html>

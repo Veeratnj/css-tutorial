@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Order</title>
+<style>
+.c { display: flex; background: #eef; padding: 8px; }
+.item { background: #36c; color: white; padding: 15px; margin: 4px; }
+.a { order: 3; } /* Default is 0; lower numbers come first */
+.b { order: 1; }
+.d { order: 2; }
+.e { order: -1; } /* Negative moves to the front */
+</style>
+</head>
+<body>
+<h1>Order</h1>
+<div class='c'><div class='item a'>A (3)</div><div class='item b'>B (1)</div><div class='item d'>C (2)</div><div class='item e'>D (-1)</div></div>
+<p>HTML order is A B C D; visual order follows the order property.</p>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Flex Grow</title>
+<style>
+.c { display: flex; background: #eef; padding: 8px; }
+.item { background: #36c; color: white; padding: 15px; margin: 4px; }
+.g1 { flex-grow: 1; } /* Shares leftover space by ratio */
+.g2 { flex-grow: 2; } /* Gets twice as much */
+</style>
+</head>
+<body>
+<h1>Flex Grow</h1>
+<div class='c'><div class='item'>no grow</div><div class='item g1'>grow 1</div><div class='item g2'>grow 2</div></div>
+</body>
+</html>

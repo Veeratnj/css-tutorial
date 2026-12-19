@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Align Self</title>
+<style>
+.c { display: flex; height: 150px; background: #eef; padding: 8px; align-items: flex-start; }
+.item { background: #36c; color: white; padding: 10px; margin: 4px; }
+.i2 { align-self: center; } /* Overrides align-items for ONE item */
+.i3 { align-self: flex-end; }
+.i4 { align-self: stretch; }
+</style>
+</head>
+<body>
+<h1>Align Self</h1>
+<div class='c'><div class='item'>1 (start)</div><div class='item i2'>2 center</div><div class='item i3'>3 end</div><div class='item i4'>4 stretch</div></div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Flex Basis</title>
+<style>
+.c { display: flex; background: #eef; padding: 8px; margin-bottom: 10px; }
+.item { background: #36c; color: white; padding: 15px; margin: 4px; }
+.a { flex-basis: 100px; } /* Starting size along the main axis */
+.b { flex-basis: 30%; }
+.d { flex-basis: auto; } /* Use width or content size */
+.col { flex-direction: column; height: 250px; }
+.col .a { flex-basis: 120px; } /* In a column, basis sets height */
+</style>
+</head>
+<body>
+<h1>Flex Basis</h1>
+<div class='c'><div class='item a'>100px</div><div class='item b'>30%</div><div class='item d'>auto</div></div>
+<div class='c col'><div class='item a'>120px tall</div><div class='item d'>auto</div></div>
+</body>
+</html>

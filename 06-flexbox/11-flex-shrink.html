@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Flex Shrink</title>
+<style>
+.c { display: flex; width: 400px; background: #eef; padding: 8px; }
+.item { background: #36c; color: white; width: 200px; padding: 15px; margin: 4px; flex-shrink: 1; } /* Default 1: shrinks when space is short */
+.no { flex-shrink: 0; background: crimson; } /* Never shrinks */
+.more { flex-shrink: 3; background: seagreen; } /* Shrinks faster */
+</style>
+</head>
+<body>
+<h1>Flex Shrink</h1>
+<div class='c'><div class='item'>shrink 1</div><div class='item no'>shrink 0</div><div class='item more'>shrink 3</div></div>
+</body>
+</html>

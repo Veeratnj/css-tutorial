@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Flex Shorthand</title>
+<style>
+.c { display: flex; background: #eef; padding: 8px; }
+.item { background: #36c; color: white; padding: 15px; margin: 4px; }
+.a { flex: 1; } /* = 1 1 0 : grow equally */
+.b { flex: 2; } /* Twice the share */
+.d { flex: 0 0 120px; } /* Fixed 120px: no grow, no shrink */
+.e { flex: auto; } /* = 1 1 auto */
+</style>
+</head>
+<body>
+<h1>Flex Shorthand</h1>
+<p>flex: grow shrink basis</p>
+<div class='c'><div class='item a'>flex 1</div><div class='item b'>flex 2</div><div class='item d'>0 0 120px</div></div>
+</body>
+</html>

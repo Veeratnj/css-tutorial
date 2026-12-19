@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Align Content</title>
+<style>
+.c { display: flex; flex-wrap: wrap; width: 300px; height: 220px; background: #eef; margin-bottom: 10px; } /* align-content spaces multiple LINES; needs flex-wrap and extra height */
+.item { background: #36c; color: white; width: 120px; padding: 10px; margin: 2px; }
+.a { align-content: flex-start; }
+.b { align-content: center; }
+.d { align-content: space-between; }
+.e { align-content: space-around; }
+</style>
+</head>
+<body>
+<h1>Align Content</h1>
+<p>flex-start</p><div class='c a'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<p>center</p><div class='c b'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<p>space-between</p><div class='c d'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<p>space-around</p><div class='c e'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+</body>
+</html>
