@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>::before</title>
+<style>
+.note::before { content: 'Note: '; font-weight: bold; color: crimson; } /* Inserts generated content BEFORE the element's content; content is required */
+.quote::before { content: '\201C'; font-size: 2em; color: #999; }
+.icon::before { content: ''; display: inline-block; width: 12px; height: 12px; background: green; border-radius: 50%; margin-right: 6px; }
+</style>
+</head>
+<body>
+<h1>::before</h1>
+<p class='note'>This is a note.</p>
+<p class='quote'>A quoted sentence.</p>
+<p class='icon'>Status online</p>
+</body>
+</html>

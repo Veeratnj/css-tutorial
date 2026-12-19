@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>:not()</title>
+<style>
+p:not(.skip) { color: green; } /* Every p WITHOUT class skip */
+li:not(:last-child) { border-bottom: 1px solid #ccc; } /* Separators except after the last */
+input:not([type='submit']) { border: 1px solid #36c; padding: 4px; }
+</style>
+</head>
+<body>
+<h1>:not()</h1>
+<p>Green paragraph</p>
+<p class='skip'>Normal paragraph</p>
+<ul><li>One</li><li>Two</li><li>Three</li></ul>
+<input type='text'> <input type='submit' value='Send'>
+</body>
+</html>

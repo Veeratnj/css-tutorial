@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>:required</title>
+<style>
+input:required { border: 2px solid crimson; } /* Fields with the required attribute */
+input:optional { border: 2px solid #aaa; }
+input:valid { background: #efe; }
+input:invalid { background: #fee; } /* Related validation pseudo-classes */
+</style>
+</head>
+<body>
+<h1>:required</h1>
+<form>
+<input type='text' placeholder='Required' required><br><br>
+<input type='text' placeholder='Optional'><br><br>
+<button>Submit</button>
+</form>
+</body>
+</html>

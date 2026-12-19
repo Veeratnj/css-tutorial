@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>::after</title>
+<style>
+a[href^='http']::after { content: ' \2197'; } /* Arrow after external links */
+.clearfix::after { content: ''; display: block; clear: both; } /* Classic clearfix */
+.badge::after { content: 'NEW'; background: crimson; color: white; font-size: 11px; padding: 2px 6px; margin-left: 8px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>::after</h1>
+<p><a href='https://example.com'>External link</a></p>
+<p class='badge'>Product name</p>
+<div class='clearfix'></div>
+</body>
+</html>
