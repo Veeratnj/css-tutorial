@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Translate</title>
+<style>
+.box { width: 80px; height: 80px; background: #36c; color: white; margin: 30px; transition: transform 0.5s; }
+.x:hover { transform: translateX(100px); } /* Horizontal */
+.y:hover { transform: translateY(-20px); } /* Vertical; negative = up */
+.xy:hover { transform: translate(100px, 20px); } /* Both */
+.pct:hover { transform: translate(100%, 0); } /* Percent of the element's own size */
+</style>
+</head>
+<body>
+<h1>Translate</h1>
+<div class='box x'>X</div><div class='box y'>Y</div><div class='box xy'>XY</div><div class='box pct'>%</div>
+</body>
+</html>

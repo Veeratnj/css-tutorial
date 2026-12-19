@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Animation Duration</title>
+<style>
+@keyframes move { from { margin-left: 0; } to { margin-left: 300px; } }
+.box { width: 60px; height: 40px; background: #36c; margin: 8px 0; animation-name: move; animation-iteration-count: infinite; animation-direction: alternate; animation-timing-function: linear; }
+.s1 { animation-duration: 1s; } /* Time for one cycle */
+.s3 { animation-duration: 3s; }
+.s6 { animation-duration: 6s; }
+</style>
+</head>
+<body>
+<h1>Animation Duration</h1>
+<div class='box s1'>1s</div><div class='box s3'>3s</div><div class='box s6'>6s</div>
+</body>
+</html>

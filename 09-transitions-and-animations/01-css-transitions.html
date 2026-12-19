@@ -1,0 +1,18 @@
+<!DOCTYPE html> <!-- HTML5 -->
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Transitions</title>
+<style>
+.box { width: 100px; height: 100px; background: #36c; transition: width 0.5s, background 0.5s; } /* Animate property changes smoothly instead of instantly */
+.box:hover { width: 250px; background: crimson; } /* New state that triggers the transition */
+.all { margin-top: 10px; width: 100px; height: 60px; background: teal; transition: all 0.4s; } /* all = every animatable property */
+.all:hover { height: 120px; border-radius: 30px; }
+</style>
+</head>
+<body>
+<h1>CSS Transitions</h1>
+<div class='box'></div>
+<div class='all'></div>
+</body>
+</html>

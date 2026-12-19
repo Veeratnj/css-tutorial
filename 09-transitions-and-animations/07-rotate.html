@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Rotate</title>
+<style>
+.box { width: 80px; height: 80px; background: #c36; color: white; display: inline-block; margin: 40px; transition: transform 0.6s; }
+.a:hover { transform: rotate(45deg); } /* Clockwise */
+.b:hover { transform: rotate(-45deg); } /* Anticlockwise */
+.c:hover { transform: rotate(360deg); } /* Full turn */
+.d:hover { transform: rotate(0.5turn); } /* Other units: turn, rad */
+</style>
+</head>
+<body>
+<h1>Rotate</h1>
+<div class='box a'>45deg</div><div class='box b'>-45deg</div><div class='box c'>360deg</div><div class='box d'>0.5turn</div>
+</body>
+</html>

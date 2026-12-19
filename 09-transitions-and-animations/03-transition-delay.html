@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Transition Delay</title>
+<style>
+.box { height: 50px; width: 100px; margin: 8px 0; background: #36c; color: white; transition-property: width; transition-duration: 1s; }
+.box:hover { width: 400px; }
+.d0 { transition-delay: 0s; }
+.d1 { transition-delay: 1s; } /* Waits 1s before starting */
+.d2 { transition-delay: 2s; }
+</style>
+</head>
+<body>
+<h1>Transition Delay</h1>
+<div class='box d0'>no delay</div>
+<div class='box d1'>1s delay</div>
+<div class='box d2'>2s delay</div>
+</body>
+</html>

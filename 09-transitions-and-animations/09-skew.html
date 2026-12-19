@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Skew</title>
+<style>
+.box { width: 100px; height: 80px; background: #a63; color: white; display: inline-block; margin: 40px; transition: transform 0.4s; }
+.a:hover { transform: skewX(25deg); } /* Slant horizontally */
+.b:hover { transform: skewY(15deg); } /* Slant vertically */
+.c:hover { transform: skew(20deg, 10deg); } /* Both */
+</style>
+</head>
+<body>
+<h1>Skew</h1>
+<div class='box a'>skewX</div><div class='box b'>skewY</div><div class='box c'>skew</div>
+</body>
+</html>

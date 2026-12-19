@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Transition Duration</title>
+<style>
+.box { height: 50px; width: 100px; margin: 8px 0; background: #36c; color: white; }
+.box:hover { width: 400px; }
+.fast { transition-duration: 0.2s; } /* Short */
+.medium { transition-duration: 1s; }
+.slow { transition-duration: 3s; } /* Long; units: s or ms */
+.ms { transition-duration: 500ms; }
+</style>
+</head>
+<body>
+<h1>Transition Duration</h1>
+<div class='box fast'>0.2s</div>
+<div class='box medium'>1s</div>
+<div class='box slow'>3s</div>
+<div class='box ms'>500ms</div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Transition Timing Function</title>
+<style>
+.box { height: 40px; width: 100px; margin: 6px 0; background: #36c; color: white; transition-property: width; transition-duration: 2s; }
+.box:hover { width: 400px; }
+.ease { transition-timing-function: ease; } /* Default: slow-fast-slow */
+.linear { transition-timing-function: linear; } /* Constant speed */
+.in { transition-timing-function: ease-in; } /* Slow start */
+.out { transition-timing-function: ease-out; } /* Slow end */
+.inout { transition-timing-function: ease-in-out; }
+.steps { transition-timing-function: steps(5); } /* Jumps in 5 steps */
+.bezier { transition-timing-function: cubic-bezier(0.68, -0.55, 0.27, 1.55); } /* Custom curve */
+</style>
+</head>
+<body>
+<h1>Transition Timing Function</h1>
+<div class='box ease'>ease</div>
+<div class='box linear'>linear</div>
+<div class='box in'>ease-in</div>
+<div class='box out'>ease-out</div>
+<div class='box inout'>ease-in-out</div>
+<div class='box steps'>steps(5)</div>
+<div class='box bezier'>cubic-bezier</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Transform Property</title>
+<style>
+.box { width: 80px; height: 80px; background: #36c; color: white; display: inline-block; margin: 40px; transition: transform 0.5s; } /* transform changes shape/position without affecting layout */
+.a:hover { transform: translateX(30px); }
+.b:hover { transform: rotate(45deg); }
+.c:hover { transform: scale(1.5); }
+.d:hover { transform: skewX(20deg); }
+.e:hover { transform: translateX(20px) rotate(20deg) scale(1.2); } /* Combine several; applied right to left */
+.f { transform-origin: top left; } /* Pivot point */
+.f:hover { transform: rotate(30deg); }
+</style>
+</head>
+<body>
+<h1>Transform Property</h1>
+<div class='box a'>translate</div><div class='box b'>rotate</div><div class='box c'>scale</div><div class='box d'>skew</div><div class='box e'>combo</div><div class='box f'>origin</div>
+</body>
+</html>

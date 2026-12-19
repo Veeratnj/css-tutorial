@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Animation Delay</title>
+<style>
+@keyframes move { from { margin-left: 0; } to { margin-left: 300px; } }
+.box { width: 60px; height: 40px; background: #36c; margin: 8px 0; animation: move 2s forwards; }
+.d0 { animation-delay: 0s; }
+.d2 { animation-delay: 2s; } /* Starts after 2 seconds */
+.dn { animation-delay: -1s; } /* Negative: starts partway through */
+</style>
+</head>
+<body>
+<h1>Animation Delay</h1>
+<div class='box d0'>0s</div><div class='box d2'>2s</div><div class='box dn'>-1s</div>
+</body>
+</html>

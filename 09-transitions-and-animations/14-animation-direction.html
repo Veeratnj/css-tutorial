@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Animation Direction</title>
+<style>
+@keyframes move { from { margin-left: 0; } to { margin-left: 300px; } }
+.box { width: 100px; height: 40px; background: #36c; color: white; margin: 8px 0; animation: move 2s infinite linear; }
+.n { animation-direction: normal; } /* from to, then restart */
+.r { animation-direction: reverse; } /* to from */
+.a { animation-direction: alternate; } /* Back and forth */
+.ar { animation-direction: alternate-reverse; } /* Back and forth starting backwards */
+</style>
+</head>
+<body>
+<h1>Animation Direction</h1>
+<div class='box n'>normal</div><div class='box r'>reverse</div><div class='box a'>alternate</div><div class='box ar'>alternate-reverse</div>
+</body>
+</html>

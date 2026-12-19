@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Animation Iteration Count</title>
+<style>
+@keyframes move { from { margin-left: 0; } to { margin-left: 300px; } }
+.box { width: 60px; height: 40px; background: #36c; margin: 8px 0; animation-name: move; animation-duration: 1s; }
+.one { animation-iteration-count: 1; } /* Default */
+.three { animation-iteration-count: 3; } /* Plays 3 times */
+.half { animation-iteration-count: 1.5; } /* Fractions allowed */
+.inf { animation-iteration-count: infinite; } /* Forever */
+</style>
+</head>
+<body>
+<h1>Animation Iteration Count</h1>
+<div class='box one'>1</div><div class='box three'>3</div><div class='box half'>1.5</div><div class='box inf'>infinite</div>
+</body>
+</html>
