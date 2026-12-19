@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Box Shadow</title>
+<style>
+div { width: 150px; height: 80px; margin: 20px; display: inline-block; background: white; text-align: center; line-height: 80px; }
+.s1 { box-shadow: 5px 5px 10px gray; } /* x, y, blur, colour */
+.s2 { box-shadow: 0 0 15px 5px rgba(0, 100, 255, 0.6); } /* Spread radius */
+.s3 { box-shadow: inset 0 0 10px black; } /* Inner shadow */
+.s4 { box-shadow: 0 4px 6px rgba(0,0,0,.2), 0 10px 20px rgba(0,0,0,.2); } /* Layered card shadow */
+</style>
+</head>
+<body>
+<h1>Box Shadow</h1>
+<div class='s1'>basic</div>
+<div class='s2'>glow</div>
+<div class='s3'>inset</div>
+<div class='s4'>layered</div>
+</body>
+</html>

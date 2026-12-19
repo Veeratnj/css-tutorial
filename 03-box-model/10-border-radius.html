@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Border Radius</title>
+<style>
+div { width: 120px; height: 80px; background: tomato; margin: 10px; display: inline-block; color: white; text-align: center; line-height: 80px; }
+.r1 { border-radius: 10px; } /* All corners */
+.r2 { border-radius: 40px 0 40px 0; } /* TL, TR, BR, BL */
+.circle { width: 80px; border-radius: 50%; } /* 50% on a square = circle */
+.pill { border-radius: 40px; } /* Pill shape */
+</style>
+</head>
+<body>
+<h1>Border Radius</h1>
+<div class='r1'>10px</div>
+<div class='r2'>mixed</div>
+<div class='circle'>circle</div>
+<div class='pill'>pill</div>
+</body>
+</html>

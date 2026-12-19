@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Min-width and Max-width</title>
+<style>
+.max { max-width: 400px; background: #fdc; padding: 10px; } /* Never wider than 400px; shrinks on small screens */
+.min { min-width: 300px; width: 10%; background: #cfd; padding: 10px; margin-top: 10px; } /* Never narrower than 300px */
+img { max-width: 100%; height: auto; } /* Responsive image pattern */
+</style>
+</head>
+<body>
+<h1>Min-width and Max-width</h1>
+<div class='max'>max-width: 400px. Resize the window to see it shrink below 400px.</div>
+<div class='min'>min-width: 300px even though width is 10%.</div>
+<img src='https://picsum.photos/800/200' alt='Responsive image'>
+</body>
+</html>

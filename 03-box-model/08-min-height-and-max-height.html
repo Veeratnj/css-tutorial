@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Min-height and Max-height</title>
+<style>
+.min { min-height: 100px; background: #cdf; } /* At least 100px tall, grows with content */
+.max { max-height: 60px; overflow: auto; background: #fdc; margin-top: 10px; } /* Stops at 60px, scrolls */
+</style>
+</head>
+<body>
+<h1>Min-height and Max-height</h1>
+<div class='min'>min-height: 100px</div>
+<div class='max'>max-height: 60px. This long text keeps going so that it overflows the maximum height and a scrollbar appears for the extra content. More text. More text. More text.</div>
+</body>
+</html>

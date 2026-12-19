@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Outline</title>
+<style>
+.o1 { outline: 3px solid red; padding: 10px; } /* Drawn outside the border; takes no space */
+.o2 { border: 2px solid black; outline: 4px dashed blue; outline-offset: 8px; padding: 10px; margin: 25px 0; } /* Gap between border and outline */
+input:focus { outline: 3px solid orange; } /* Focus style */
+</style>
+</head>
+<body>
+<h1>Outline</h1>
+<div class='o1'>outline: 3px solid red</div>
+<div class='o2'>outline-offset: 8px</div>
+<input type='text' placeholder='Click me to see focus outline'>
+<p>Outline differs from border: it does not affect layout size.</p>
+</body>
+</html>
