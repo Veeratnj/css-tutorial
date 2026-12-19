@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Logical Properties</title>
+<style>
+.box { background: #eef; border: 1px solid #36c; margin: 10px; } /* Logical properties follow writing direction (LTR, RTL, vertical) instead of physical left/right */
+.a { inline-size: 250px; block-size: 60px; } /* width / height */
+.b { padding-inline: 30px; padding-block: 10px; } /* left+right / top+bottom */
+.c { margin-inline-start: 40px; } /* left in LTR, right in RTL */
+.d { border-inline-start: 6px solid crimson; } /* Leading edge */
+.e { text-align: start; } /* instead of left */
+.f { inset-inline-start: 0; position: relative; } /* instead of left */
+</style>
+</head>
+<body>
+<h1>CSS Logical Properties</h1>
+<div class='box a'>inline-size / block-size</div>
+<div class='box b'>padding-inline / padding-block</div>
+<div class='box c'>margin-inline-start</div>
+<div class='box d'>border-inline-start</div>
+<div dir='rtl' class='box c d'>RTL: edges flip automatically</div>
+</body>
+</html>

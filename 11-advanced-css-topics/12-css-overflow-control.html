@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Overflow Control</title>
+<style>
+.box { width: 220px; height: 70px; border: 2px solid #333; margin: 8px; display: inline-block; vertical-align: top; padding: 4px; }
+.ellipsis { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } /* Single-line truncation with ... */
+.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; height: auto; } /* Truncate after 2 lines */
+.wrap { overflow-wrap: anywhere; } /* Break long words */
+.gutter { overflow-y: auto; scrollbar-gutter: stable; } /* Reserve scrollbar space to avoid layout shift */
+.contain { overscroll-behavior: contain; overflow-y: auto; } /* Stop scroll chaining to the page */
+.thin { overflow-y: auto; scrollbar-width: thin; scrollbar-color: crimson #eee; } /* Style the scrollbar */
+</style>
+</head>
+<body>
+<h1>CSS Overflow Control</h1>
+<div class='box ellipsis'>This is a very long single line of text that gets cut off.</div>
+<div class='box clamp'>This text is clamped to two lines and anything longer than that is hidden from view with an ellipsis at the end of the second line.</div>
+<div class='box wrap'>Supercalifragilisticexpialidocious_Pneumonoultramicroscopic</div>
+<div class='box gutter'>Scrollbar gutter stable. Lots of text. Lots of text. Lots of text. Lots of text. Lots of text.</div>
+<div class='box contain'>overscroll contain. Lots of text. Lots of text. Lots of text. Lots of text. Lots of text.</div>
+<div class='box thin'>Thin crimson scrollbar. Lots of text. Lots of text. Lots of text. Lots of text. Lots of text.</div>
+</body>
+</html>

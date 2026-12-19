@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>var() Function</title>
+<style>
+:root { --bg: #eef; --text: #223; }
+.a { background: var(--bg); color: var(--text); padding: 10px; } /* var(--name) reads a variable */
+.b { color: var(--missing, crimson); padding: 10px; } /* Second argument is a fallback */
+.c { --size: 2rem; font-size: calc(var(--size) * 1.5); padding: 10px; } /* Works inside calc() */
+@media (prefers-color-scheme: dark) { :root { --bg: #223; --text: #eef; } } /* Theme by swapping variables */
+</style>
+</head>
+<body>
+<h1>var() Function</h1>
+<div class='a'>var(--bg) and var(--text)</div>
+<div class='b'>Fallback colour used</div>
+<div class='c'>var inside calc()</div>
+</body>
+</html>

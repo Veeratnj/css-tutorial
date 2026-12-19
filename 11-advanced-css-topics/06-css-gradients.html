@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Gradients</title>
+<style>
+div { height: 90px; margin-bottom: 8px; color: white; padding: 8px; }
+.lin { background: linear-gradient(135deg, #36c, #c36); }
+.rad { background: radial-gradient(circle at 30% 30%, gold, crimson); }
+.con { background: conic-gradient(red, yellow, lime, aqua, blue, magenta, red); border-radius: 50%; width: 90px; } /* Colours rotate around a centre: pie charts, colour wheels */
+.rep { background: repeating-linear-gradient(45deg, #222 0 10px, #555 10px 20px); }
+.multi { background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url('https://picsum.photos/600/90'); } /* Dark overlay on an image */
+.text { background: linear-gradient(90deg, red, blue); -webkit-background-clip: text; background-clip: text; color: transparent; font-size: 2rem; height: auto; } /* Gradient text */
+</style>
+</head>
+<body>
+<h1>CSS Gradients</h1>
+<div class='lin'>linear</div><div class='rad'>radial</div><div class='con'></div><div class='rep'>repeating</div><div class='multi'>overlay on image</div><div class='text'>Gradient text</div>
+</body>
+</html>

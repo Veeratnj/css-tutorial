@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Scroll Behavior</title>
+<style>
+html { scroll-behavior: smooth; } /* Anchor links and scrollTo animate instead of jumping */
+section { height: 80vh; padding: 20px; }
+#a { background: #cde; } #b { background: #dec; } #c { background: #edc; }
+nav { position: sticky; top: 0; background: #223; padding: 10px; }
+nav a { color: white; margin-right: 12px; }
+section { scroll-margin-top: 50px; } /* Offset so the sticky nav does not cover headings */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } } /* Respect user settings */
+</style>
+</head>
+<body>
+<nav><a href='#a'>A</a><a href='#b'>B</a><a href='#c'>C</a></nav>
+<h1>CSS Scroll Behavior</h1>
+<section id='a'>Section A</section><section id='b'>Section B</section><section id='c'>Section C</section>
+</body>
+</html>

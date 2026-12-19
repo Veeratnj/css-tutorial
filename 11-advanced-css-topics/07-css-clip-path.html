@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Clip-path</title>
+<style>
+.s { width: 150px; height: 150px; background: #36c; display: inline-block; margin: 10px; transition: clip-path 0.5s; } /* clip-path shows only the part inside the shape */
+.circle { clip-path: circle(50%); }
+.ellipse { clip-path: ellipse(50% 35%); }
+.triangle { clip-path: polygon(50% 0, 0 100%, 100% 100%); } /* Points as x y pairs */
+.hex { clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); }
+.star { clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
+.inset { clip-path: inset(10% round 20px); }
+.hover { clip-path: circle(20%); }
+.hover:hover { clip-path: circle(75%); } /* Animatable */
+</style>
+</head>
+<body>
+<h1>CSS Clip-path</h1>
+<div class='s circle'></div><div class='s ellipse'></div><div class='s triangle'></div><div class='s hex'></div><div class='s star'></div><div class='s inset'></div><div class='s hover'></div>
+</body>
+</html>

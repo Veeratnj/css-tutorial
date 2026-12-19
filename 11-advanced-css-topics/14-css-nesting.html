@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Nesting</title>
+<style>
+.card { background: #eef; padding: 16px; border-radius: 8px; /* Native nesting: no Sass needed */
+  h2 { margin: 0 0 8px; color: #223; } /* .card h2 */
+  p { color: #555; } /* .card p */
+  &:hover { box-shadow: 0 4px 12px rgba(0,0,0,.3); } /* & = the parent selector */
+  &.featured { background: gold; } /* .card.featured */
+  .btn { background: #36c; color: white; padding: 6px 12px; border: none;
+    &:hover { background: crimson; } } /* Nest several levels */
+  @media (min-width: 600px) { padding: 32px; } /* Media queries can nest too */
+}
+</style>
+</head>
+<body>
+<h1>CSS Nesting</h1>
+<div class='card'><h2>Title</h2><p>Nested rules keep related styles together.</p><button class='btn'>Button</button></div>
+<div class='card featured' style='margin-top:10px'><h2>Featured</h2><p>.card.featured</p></div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>CSS Accessibility</title>
+<style>
+body { color: #222; background: #fff; line-height: 1.6; } /* Keep contrast ratio at least 4.5:1 for text */
+:focus-visible { outline: 3px solid #36c; outline-offset: 2px; } /* Never remove focus indicators without a replacement */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } /* Visually hidden, still read by screen readers */
+.skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: gold; padding: 8px; } /* Skip link */
+.btn { min-height: 44px; min-width: 44px; padding: 8px 16px; } /* Comfortable touch targets */
+.error { color: #b00020; } .error::before { content: '\26A0 '; } /* Do not rely on colour alone */
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } } /* Respect motion settings */
+@media (prefers-color-scheme: dark) { body { background: #111; color: #eee; } }
+@media (forced-colors: active) { .btn { border: 2px solid ButtonText; } } /* High-contrast mode */
+</style>
+</head>
+<body>
+<a class='skip' href='#main'>Skip to content</a>
+<main id='main'>
+<h1>CSS Accessibility</h1>
+<button class='btn'>Large touch target<span class='sr-only'> (screen reader hint)</span></button>
+<p class='error'>Error text uses an icon as well as colour.</p>
+<p>Press Tab to see the focus ring.</p>
+</main>
+</body>
+</html>

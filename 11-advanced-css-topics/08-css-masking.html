@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Masking</title>
+<style>
+.m { width: 250px; height: 150px; background: url('https://picsum.photos/250/150') center/cover; display: inline-block; margin: 10px; } /* A mask hides parts of an element based on the mask image's alpha or luminance */
+.fade { -webkit-mask-image: linear-gradient(to bottom, black, transparent); mask-image: linear-gradient(to bottom, black, transparent); } /* Fade out toward the bottom */
+.circle { -webkit-mask-image: radial-gradient(circle, black 60%, transparent 61%); mask-image: radial-gradient(circle, black 60%, transparent 61%); }
+.stripes { -webkit-mask-image: repeating-linear-gradient(90deg, black 0 10px, transparent 10px 20px); mask-image: repeating-linear-gradient(90deg, black 0 10px, transparent 10px 20px); }
+</style>
+</head>
+<body>
+<h1>CSS Masking</h1>
+<div class='m fade'></div><div class='m circle'></div><div class='m stripes'></div>
+<p>Clip-path makes hard-edged shapes; masks allow soft, semi-transparent edges.</p>
+</body>
+</html>

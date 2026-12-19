@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Layers (@layer)</title>
+<style>
+@layer reset, base, components, utilities; /* Declare order: later layers win over earlier ones, regardless of specificity */
+@layer reset { * { margin: 0; box-sizing: border-box; } }
+@layer base { p { color: #333; font-size: 18px; } }
+@layer components { .note { color: white; background: #36c; padding: 10px; } #page .note { background: purple; } } /* Even with higher specificity here... */
+@layer utilities { .bg-red { background: crimson; } } /* ...a later layer still wins */
+.unlayered { color: orange; } /* Unlayered styles beat ALL layers */
+</style>
+</head>
+<body id='page'>
+<h1>CSS Layers (@layer)</h1>
+<p>Base paragraph</p>
+<p class='note'>Component (purple from #page .note)</p>
+<p class='note bg-red'>Utilities layer wins: red</p>
+<p class='note unlayered'>Unlayered colour wins: orange text</p>
+</body>
+</html>

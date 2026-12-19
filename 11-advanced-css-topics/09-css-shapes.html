@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Shapes</title>
+<style>
+.shape { display: inline-block; margin: 10px; vertical-align: top; }
+.square { width: 80px; height: 80px; background: #36c; }
+.circle { width: 80px; height: 80px; background: crimson; border-radius: 50%; }
+.oval { width: 120px; height: 70px; background: seagreen; border-radius: 50%; }
+.triangle { width: 0; height: 0; border-left: 50px solid transparent; border-right: 50px solid transparent; border-bottom: 90px solid orange; } /* Border trick */
+.trap { width: 100px; height: 0; border-bottom: 70px solid purple; border-left: 25px solid transparent; border-right: 25px solid transparent; }
+.float { float: left; width: 150px; height: 150px; background: #36c; shape-outside: circle(50%); clip-path: circle(50%); margin-right: 16px; } /* Text wraps around the circle */
+</style>
+</head>
+<body>
+<h1>CSS Shapes</h1>
+<div class='shape square'></div><div class='shape circle'></div><div class='shape oval'></div><div class='shape triangle'></div><div class='shape trap'></div>
+<div style='margin-top:20px; overflow:hidden'><div class='float'></div><p>shape-outside lets text flow around a non-rectangular float. This paragraph wraps along the curve of the circle. This paragraph wraps along the curve of the circle. This paragraph wraps along the curve of the circle.</p></div>
+</body>
+</html>

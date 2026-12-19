@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Filters</title>
+<style>
+img { width: 150px; margin: 6px; transition: filter 0.3s; }
+.blur { filter: blur(4px); }
+.gray { filter: grayscale(100%); }
+.sepia { filter: sepia(80%); }
+.bright { filter: brightness(1.5); }
+.contrast { filter: contrast(200%); }
+.hue { filter: hue-rotate(120deg); }
+.invert { filter: invert(100%); }
+.combo { filter: grayscale(50%) contrast(120%) brightness(1.1); } /* Chain several filters */
+.shadow { filter: drop-shadow(5px 5px 6px black); } /* Follows the shape of transparent images */
+img:hover { filter: none; }
+.glass { background: rgba(255,255,255,.3); backdrop-filter: blur(8px); padding: 20px; } /* Filters what is BEHIND the element */
+</style>
+</head>
+<body>
+<h1>CSS Filters</h1>
+<img class='blur' src='https://picsum.photos/150?1' alt=''><img class='gray' src='https://picsum.photos/150?2' alt=''><img class='sepia' src='https://picsum.photos/150?3' alt=''><img class='bright' src='https://picsum.photos/150?4' alt=''><img class='contrast' src='https://picsum.photos/150?5' alt=''><img class='hue' src='https://picsum.photos/150?6' alt=''><img class='invert' src='https://picsum.photos/150?7' alt=''><img class='combo' src='https://picsum.photos/150?8' alt=''><img class='shadow' src='https://picsum.photos/150?9' alt=''>
+<div style="background:url('https://picsum.photos/600/150'); padding:30px; margin-top:10px"><div class='glass'>backdrop-filter glass effect</div></div>
+</body>
+</html>

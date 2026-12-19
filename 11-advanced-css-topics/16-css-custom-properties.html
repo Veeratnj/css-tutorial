@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Custom Properties</title>
+<style>
+@property --angle { syntax: '<angle>'; inherits: false; initial-value: 0deg; } /* Register a typed property so it can animate */
+:root { --radius: 8px; --hue: 220; }
+.theme { background: hsl(var(--hue) 70% 50%); color: white; padding: 20px; border-radius: var(--radius); } /* Build colours from parts */
+.spin { width: 120px; height: 120px; background: conic-gradient(from var(--angle), red, blue, red); animation: rot 3s linear infinite; }
+@keyframes rot { to { --angle: 360deg; } } /* Animating a custom property */
+</style>
+</head>
+<body>
+<h1>CSS Custom Properties</h1>
+<div class='theme' id='t'>Theme box</div>
+<p><input type='range' min='0' max='360' value='220' oninput="document.documentElement.style.setProperty('--hue', this.value)"> <!-- JavaScript can change variables at runtime --> Change hue</p>
+<div class='spin'></div>
+</body>
+</html>

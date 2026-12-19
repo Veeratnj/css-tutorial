@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Performance Optimization</title>
+<style>
+/* 1. Animate transform and opacity: they avoid layout and paint work */
+.good { transition: transform 0.3s, opacity 0.3s; will-change: transform; } /* will-change hints the browser: use sparingly */
+.good:hover { transform: translateY(-6px); opacity: 0.8; }
+.bad { position: relative; transition: top 0.3s; } /* top triggers layout on every frame */
+.bad:hover { top: -6px; }
+/* 2. Skip rendering of off-screen content */
+.section { content-visibility: auto; contain-intrinsic-size: 0 500px; }
+/* 3. contain isolates a component so changes do not affect the rest of the page */
+.widget { contain: layout paint; }
+/* 4. Keep selectors short and flat */
+.nav-link { color: #36c; } /* better than nav ul li a.link span */
+.box { width: 150px; height: 60px; background: #36c; color: white; margin: 10px; }
+</style>
+</head>
+<body>
+<h1>CSS Performance Optimization</h1>
+<div class='box good'>transform + opacity (fast)</div>
+<div class='box bad'>top (slower)</div>
+<div class='section widget'>content-visibility: auto and contain</div>
+<ul>
+<li>Minify and compress CSS; remove unused rules.</li>
+<li>Inline critical CSS; load the rest with media or preload.</li>
+<li>Avoid @import; use link tags.</li>
+<li>Use font-display: swap for web fonts.</li>
+</ul>
+</body>
+</html>

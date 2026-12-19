@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Functions</title>
+<style>
+.calc { width: calc(100% - 100px); background: #cde; padding: 10px; } /* Mix units */
+.min { width: min(90%, 500px); background: #dec; padding: 10px; margin-top: 8px; } /* Smaller value wins: acts like max-width */
+.max { width: max(50%, 300px); background: #edc; padding: 10px; margin-top: 8px; } /* Larger value wins: acts like min-width */
+.clamp { width: clamp(200px, 50%, 600px); background: #fcd; padding: 10px; margin-top: 8px; } /* min, preferred, max */
+h2 { font-size: clamp(1.2rem, 3vw, 2.5rem); }
+</style>
+</head>
+<body>
+<h1>CSS Functions</h1>
+<div class='calc'>calc(100% - 100px)</div>
+<div class='min'>min(90%, 500px)</div>
+<div class='max'>max(50%, 300px)</div>
+<div class='clamp'>clamp(200px, 50%, 600px)</div>
+<h2>Fluid heading with clamp()</h2>
+</body>
+</html>

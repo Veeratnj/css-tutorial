@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>CSS Blend Modes</title>
+<style>
+.bg { width: 220px; height: 140px; display: inline-block; margin: 8px; background: url('https://picsum.photos/220/140') center/cover, orange; } /* mix-blend-mode blends an element with what is behind it; background-blend-mode blends its own layers */
+.multiply { background-blend-mode: multiply; }
+.screen { background-blend-mode: screen; }
+.overlay { background-blend-mode: overlay; }
+.difference { background-blend-mode: difference; }
+.wrap { background: url('https://picsum.photos/700/150'); padding: 20px; }
+.wrap h2 { color: white; font-size: 3rem; margin: 0; mix-blend-mode: difference; } /* Text blends with the image */
+</style>
+</head>
+<body>
+<h1>CSS Blend Modes</h1>
+<div class='bg multiply'>multiply</div><div class='bg screen'>screen</div><div class='bg overlay'>overlay</div><div class='bg difference'>difference</div>
+<div class='wrap'><h2>mix-blend-mode</h2></div>
+</body>
+</html>
