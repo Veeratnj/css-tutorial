@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Text Shadow</title>
+<style>
+h1 { font-size: 48px; }
+.basic { text-shadow: 2px 2px 4px gray; } /* x, y, blur, colour */
+.glow { color: white; background: #222; text-shadow: 0 0 10px cyan, 0 0 20px blue; } /* Multiple shadows = glow */
+.emboss { text-shadow: 1px 1px 0 #fff, -1px -1px 0 #888; } /* Engraved look */
+</style>
+</head>
+<body>
+<h1 class='basic'>Basic shadow</h1>
+<h1 class='glow'>Glow effect</h1>
+<h1 class='emboss'>Emboss effect</h1>
+</body>
+</html>

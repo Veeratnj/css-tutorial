@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Web Fonts (@font-face)</title>
+<style>
+@font-face { /* Define your own font family */
+  font-family: 'MyFont'; /* Name used later */
+  src: url('fonts/MyFont.woff2') format('woff2'), /* Best compression */
+       url('fonts/MyFont.woff') format('woff'); /* Fallback format */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Show fallback text first, swap when loaded */
+}
+.custom { font-family: 'MyFont', Arial, sans-serif; } /* Fallback if the file is missing */
+</style>
+</head>
+<body>
+<h1>Web Fonts (@font-face)</h1>
+<p class='custom'>This text uses MyFont if fonts/MyFont.woff2 exists; otherwise Arial.</p>
+<p>Add your own font files in a fonts folder next to this file.</p>
+</body>
+</html>
