@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Breakpoints</title>
+<style>
+:root { --bp-sm: 576px; --bp-md: 768px; --bp-lg: 992px; --bp-xl: 1200px; } /* Common breakpoints (variables cannot be used inside @media) */
+.label::after { content: 'xs (< 576px)'; }
+@media (min-width: 576px) { .label::after { content: 'sm (>= 576px)'; } }
+@media (min-width: 768px) { .label::after { content: 'md (>= 768px)'; } }
+@media (min-width: 992px) { .label::after { content: 'lg (>= 992px)'; } }
+@media (min-width: 1200px) { .label::after { content: 'xl (>= 1200px)'; } }
+.label { font-size: 24px; padding: 20px; background: #eef; }
+</style>
+</head>
+<body>
+<h1>Breakpoints</h1>
+<p>Choose breakpoints where YOUR content breaks, not for specific devices.</p>
+<div class='label'>Current breakpoint: </div>
+</body>
+</html>

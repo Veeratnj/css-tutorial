@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Responsive Navigation Bar</title>
+<style>
+body { margin: 0; font-family: Arial, sans-serif; }
+nav { background: #223; display: flex; flex-wrap: wrap; align-items: center; padding: 0 16px; }
+.logo { color: white; font-weight: bold; padding: 16px 0; margin-right: auto; }
+.toggle { display: none; } /* Hidden checkbox hack */
+.burger { display: block; color: white; font-size: 26px; cursor: pointer; } /* Hamburger icon on mobile */
+.links { display: none; width: 100%; flex-direction: column; } /* Menu hidden on mobile */
+.toggle:checked ~ .links { display: flex; } /* Show when checked */
+.links a { color: white; text-decoration: none; padding: 12px 0; border-top: 1px solid #446; }
+@media (min-width: 700px) {
+ .burger { display: none; }
+ .links { display: flex; flex-direction: row; width: auto; }
+ .links a { border: none; padding: 16px; }
+ .links a:hover { background: #446; }
+} /* Desktop: full horizontal menu */
+</style>
+</head>
+<body>
+<nav>
+<div class='logo'>MySite</div>
+<label class='burger' for='t'>&#9776;</label>
+<input type='checkbox' id='t' class='toggle'>
+<div class='links'><a href='#'>Home</a><a href='#'>About</a><a href='#'>Services</a><a href='#'>Contact</a></div>
+</nav>
+<p style='padding:16px'>Resize the window to see the hamburger menu appear.</p>
+</body>
+</html>

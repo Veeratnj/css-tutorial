@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Desktop-first Design</title>
+<style>
+/* Desktop-first: base styles are for large screens, max-width scales down */
+.cards { display: grid; gap: 10px; grid-template-columns: repeat(4, 1fr); } /* 4 columns by default */
+.card { background: crimson; color: white; padding: 20px; }
+@media (max-width: 999px) { .cards { grid-template-columns: repeat(2, 1fr); } } /* Tablet */
+@media (max-width: 599px) { .cards { grid-template-columns: 1fr; } } /* Phone */
+</style>
+</head>
+<body>
+<h1>Desktop-first Design</h1>
+<div class='cards'><div class='card'>1</div><div class='card'>2</div><div class='card'>3</div><div class='card'>4</div></div>
+<p>Mobile-first is usually preferred: it needs less overriding CSS.</p>
+</body>
+</html>

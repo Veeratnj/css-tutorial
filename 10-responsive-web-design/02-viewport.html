@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'> <!-- width=device-width: match the screen width. initial-scale=1: no zoom at load -->
+<title>Viewport</title>
+<style>
+.full { width: 100vw; height: 20vh; background: #36c; color: white; } /* vw/vh = % of viewport width/height */
+.half { width: 50vw; height: 30vh; background: crimson; color: white; }
+</style>
+</head>
+<body style='margin:0'>
+<h1>Viewport</h1>
+<p>Without the meta tag, phones render at ~980px wide and shrink the page.</p>
+<div class='full'>100vw x 20vh</div>
+<div class='half'>50vw x 30vh</div>
+</body>
+</html>

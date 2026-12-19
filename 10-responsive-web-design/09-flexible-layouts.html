@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Flexible Layouts</title>
+<style>
+* { box-sizing: border-box; }
+.container { max-width: 1000px; width: 90%; margin: 0 auto; } /* Fluid up to a cap, centred */
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; } /* Wraps when narrow */
+.col { flex: 1 1 250px; background: #36c; color: white; padding: 20px; } /* Grow, shrink, 250px base */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; } /* Responsive grid without media queries */
+.cell { background: crimson; color: white; padding: 20px; }
+</style>
+</head>
+<body>
+<div class='container'>
+<h1>Flexible Layouts</h1>
+<div class='row'><div class='col'>Flex 1</div><div class='col'>Flex 2</div><div class='col'>Flex 3</div></div>
+<div class='grid'><div class='cell'>A</div><div class='cell'>B</div><div class='cell'>C</div><div class='cell'>D</div></div>
+</div>
+</body>
+</html>

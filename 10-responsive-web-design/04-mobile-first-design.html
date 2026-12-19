@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Mobile-first Design</title>
+<style>
+/* Mobile-first: base styles are for small screens, min-width adds enhancements */
+.cards { display: grid; gap: 10px; grid-template-columns: 1fr; } /* 1 column on phones */
+.card { background: #36c; color: white; padding: 20px; }
+@media (min-width: 600px) { .cards { grid-template-columns: repeat(2, 1fr); } } /* Tablet */
+@media (min-width: 1000px) { .cards { grid-template-columns: repeat(4, 1fr); } } /* Desktop */
+</style>
+</head>
+<body>
+<h1>Mobile-first Design</h1>
+<div class='cards'><div class='card'>1</div><div class='card'>2</div><div class='card'>3</div><div class='card'>4</div></div>
+</body>
+</html>

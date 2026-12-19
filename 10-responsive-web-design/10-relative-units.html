@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Relative Units</title>
+<style>
+html { font-size: 16px; }
+.pct { width: 50%; background: #cde; padding: 10px; } /* % of parent */
+.em { font-size: 1.5em; background: #dec; } /* em: relative to parent font size */
+.rem { font-size: 1.5rem; background: #edc; } /* rem: relative to root font size */
+.vw { width: 60vw; background: #fcd; padding: 10px; } /* vw: 1% of viewport width */
+.vh { height: 15vh; background: #cfc; } /* vh: 1% of viewport height */
+.ch { width: 30ch; background: #ddf; } /* ch: width of the 0 character */
+.min { width: 50vmin; height: 50vmin; background: #fdd; } /* vmin: smaller of vw/vh */
+</style>
+</head>
+<body>
+<h1>Relative Units</h1>
+<div class='pct'>50%</div>
+<p class='em'>1.5em</p>
+<p class='rem'>1.5rem</p>
+<div class='vw'>60vw</div>
+<div class='vh'>15vh</div>
+<div class='ch'>30ch</div>
+<div class='min'>50vmin</div>
+</body>
+</html>

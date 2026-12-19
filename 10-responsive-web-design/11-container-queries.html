@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>CSS Container Queries</title>
+<style>
+.wrapper { container-type: inline-size; container-name: card-box; border: 2px dashed #999; margin: 10px 0; } /* Makes this element a query container */
+.card { display: grid; gap: 10px; padding: 10px; background: #eef; }
+@container card-box (min-width: 400px) { .card { grid-template-columns: 100px 1fr; background: #efe; } } /* Reacts to the CONTAINER width, not the viewport */
+.thumb { background: #36c; height: 80px; }
+#narrow { width: 300px; } /* Same component in different containers */
+#wide { width: 600px; }
+</style>
+</head>
+<body>
+<h1>CSS Container Queries</h1>
+<div class='wrapper' id='narrow'><div class='card'><div class='thumb'></div><div>Narrow container: stacked</div></div></div>
+<div class='wrapper' id='wide'><div class='card'><div class='thumb'></div><div>Wide container: side by side</div></div></div>
+</body>
+</html>

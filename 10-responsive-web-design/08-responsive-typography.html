@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Responsive Typography</title>
+<style>
+html { font-size: 100%; } /* Respect the user's browser setting */
+h1 { font-size: clamp(1.5rem, 5vw, 3rem); } /* min, preferred, max: scales smoothly */
+h2 { font-size: calc(1.2rem + 1vw); } /* Mix fixed and fluid */
+p { font-size: 1rem; line-height: 1.6; max-width: 65ch; } /* ch limits line length for readability */
+@media (min-width: 900px) { p { font-size: 1.125rem; } } /* Step up on large screens */
+</style>
+</head>
+<body>
+<h1>Responsive Typography</h1>
+<h2>Fluid heading with calc()</h2>
+<p>Resize the window: the headings scale with the viewport while the paragraph stays at a readable line length of about 65 characters.</p>
+</body>
+</html>

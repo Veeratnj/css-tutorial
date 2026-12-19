@@ -1,0 +1,19 @@
+<!DOCTYPE html> <!-- HTML5 -->
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'> <!-- Required for responsive pages on phones -->
+<title>Introduction to Responsive Design</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; padding: 16px; }
+.box { background: #36c; color: white; padding: 20px; margin-bottom: 10px; }
+@media (min-width: 700px) { .box { background: crimson; } } /* Layout adapts to the screen */
+</style>
+</head>
+<body>
+<h1>Introduction to Responsive Design</h1>
+<p>Responsive design makes one page work well on phones, tablets and desktops using fluid layouts, flexible images and media queries.</p>
+<div class='box'>Blue on small screens, red when the viewport is 700px or wider. Resize the window.</div>
+</body>
+</html>
