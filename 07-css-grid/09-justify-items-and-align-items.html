@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Justify Items and Align Items</title>
+<style>
+.g { display: grid; grid-template-columns: repeat(3, 150px); grid-auto-rows: 80px; gap: 6px; background: #eef; margin-bottom: 10px; }
+.item { background: #36c; color: white; padding: 6px; }
+.a { justify-items: center; align-items: center; } /* Position items inside their cells: horizontal, vertical */
+.b { justify-items: end; align-items: start; }
+.c { justify-items: stretch; align-items: stretch; } /* Default */
+</style>
+</head>
+<body>
+<h1>Justify Items and Align Items</h1>
+<div class='g a'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+<div class='g b'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+<div class='g c'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div></div>
+</body>
+</html>

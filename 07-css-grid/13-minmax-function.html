@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>minmax()</title>
+<style>
+.g { display: grid; grid-template-columns: minmax(100px, 200px) minmax(150px, 1fr) 100px; gap: 6px; background: #eef; padding: 8px; } /* Column never below min, never above max */
+.item { background: #36c; color: white; padding: 10px; }
+.r { grid-auto-rows: minmax(50px, auto); margin-top: 10px; } /* Rows at least 50px, grow with content */
+</style>
+</head>
+<body>
+<h1>minmax()</h1>
+<div class='g'><div class='item'>100-200px</div><div class='item'>150px-1fr</div><div class='item'>100px</div></div>
+<div class='g r'><div class='item'>short</div><div class='item'>This row grows when content is long enough to need more height than 50px.</div><div class='item'>x</div></div>
+</body>
+</html>

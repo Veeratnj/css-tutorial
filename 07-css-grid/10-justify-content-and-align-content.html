@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Justify Content and Align Content</title>
+<style>
+.g { display: grid; grid-template-columns: repeat(2, 80px); grid-template-rows: repeat(2, 50px); width: 400px; height: 250px; background: #eef; margin-bottom: 10px; gap: 6px; } /* Grid is smaller than container: these position the whole grid */
+.item { background: #36c; color: white; padding: 6px; }
+.a { justify-content: center; align-content: center; }
+.b { justify-content: space-between; align-content: space-around; }
+.c { justify-content: end; align-content: end; }
+</style>
+</head>
+<body>
+<h1>Justify Content and Align Content</h1>
+<div class='g a'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<div class='g b'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<div class='g c'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+</body>
+</html>

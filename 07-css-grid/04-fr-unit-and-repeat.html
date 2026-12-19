@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>fr Unit and repeat()</title>
+<style>
+.g { display: grid; background: #eef; padding: 8px; margin-bottom: 10px; }
+.item { background: #36c; color: white; padding: 12px; margin: 3px; }
+.a { grid-template-columns: repeat(4, 1fr); } /* 4 equal columns */
+.b { grid-template-columns: repeat(2, 100px 1fr); } /* Repeat a pattern */
+.c { grid-template-columns: 200px 1fr 1fr; } /* fr shares what remains after fixed sizes */
+</style>
+</head>
+<body>
+<h1>fr Unit and repeat()</h1>
+<div class='g a'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<div class='g b'><div class='item'>1</div><div class='item'>2</div><div class='item'>3</div><div class='item'>4</div></div>
+<div class='g c'><div class='item'>200px</div><div class='item'>1fr</div><div class='item'>1fr</div></div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Grid Column and Row Placement</title>
+<style>
+.g { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 60px; gap: 8px; background: #eef; padding: 8px; } /* Lines are numbered from 1 */
+.item { background: #36c; color: white; padding: 10px; }
+.a { grid-column: 1 / 3; } /* From line 1 to line 3 (2 columns) */
+.b { grid-column: span 2; grid-row: 2 / 4; } /* Span 2 columns, rows 2-3 */
+.c { grid-column-start: 4; grid-row-start: 1; }
+</style>
+</head>
+<body>
+<h1>Grid Column and Row Placement</h1>
+<div class='g'>
+<div class='item a'>1 / 3</div>
+<div class='item c'>col 4</div>
+<div class='item b'>span 2, rows 2-3</div>
+<div class='item'>x</div><div class='item'>y</div>
+</div>
+</body>
+</html>
